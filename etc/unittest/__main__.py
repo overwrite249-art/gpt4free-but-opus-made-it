@@ -160,6 +160,10 @@ try:
 except ImportError:
     pass
 try:
+    from .test_gui_backend import *
+except ImportError:
+    pass
+try:
     from .test_gui_version import *
 except ImportError:
     pass
